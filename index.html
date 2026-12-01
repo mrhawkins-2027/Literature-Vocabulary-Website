@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Year 12 Literature Vocabulary Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Year 12 Literature Vocabulary Builder</h1>
+      <p class="subtitle">Build your analytical vocabulary, one word at a time.</p>
+    </header>
+
+    <p id="status" class="status" role="status">Loading word list&hellip;</p>
+
+    <section class="card" aria-live="polite">
+      <button id="random-btn" class="btn primary" disabled>Give me a random word</button>
+
+      <div id="word-area" class="hidden">
+        <h2 id="word" class="word"></h2>
+        <p id="word-class" class="word-class"></p>
+
+        <div class="reveal-buttons">
+          <button id="definition-btn" class="btn">Reveal definition</button>
+          <button id="synonyms-btn" class="btn">Reveal synonyms</button>
+        </div>
+
+        <div id="definition-box" class="reveal-box hidden">
+          <h3>Definition</h3>
+          <p id="definition"></p>
+        </div>
+
+        <div id="synonyms-box" class="reveal-box hidden">
+          <h3>Synonyms</h3>
+          <p id="synonyms"></p>
+        </div>
+      </div>
+    </section>
+
+    <p class="disclaimer">
+      <strong>Disclaimer:</strong> The buttons for choosing a random word, revealing its word class,
+      definition and synonyms run entirely from our spreadsheet. They don't use any AI, so clicking
+      them will not contribute to additional water being used in data centres.
+    </p>
+
+    <section id="ai-section" class="card ai-card hidden">
+      <h3>Put it in context (uses AI)</h3>
+      <p class="ai-note">
+        These buttons open an AI chatbot in a new tab with a ready-made question. Using AI
+        uses energy and water in data centres, so use them thoughtfully.
+      </p>
+      <div class="ai-buttons">
+        <button class="btn ai" data-title="Lady Audley's Secret" data-author="Mary Elizabeth Braddon">
+          Use this in a sentence about 'Lady Audley's Secret' by Mary Elizabeth Braddon
+        </button>
+        <button class="btn ai" data-title="A Raisin in the Sun" data-author="Lorraine Hansberry">
+          Use this in a sentence about 'A Raisin in the Sun' by Lorraine Hansberry
+        </button>
+        <button class="btn ai" data-title="Drylands" data-author="Thea Astley">
+          Use this in a sentence about 'Drylands' by Thea Astley
+        </button>
+        <button class="btn ai" data-title="Blakwork" data-author="Alison Whittaker">
+          Use this in a sentence about 'Blakwork' by Alison Whittaker
+        </button>
+        <a class="btn offset" href="https://www.greenfleet.com.au/pages/offset" target="_blank" rel="noopener noreferrer">
+          Offset your use of AI by donating to Greenfleet
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
